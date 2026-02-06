@@ -1,0 +1,22 @@
+fastapi
+uvicorn
+pandas
+openpyxl
+python-multipart
+google-api-python-client
+google-auth
+google-auth-oauthlib
+python-multipart
+pandas 
+openpyxl 
+xlrd
+python-dotenv
+
+# PDF Generation Dependencies
+weasyprint          # HTML to PDF conversion
+jinja2              # Template rendering
+Pillow              # Image processing
+
+
+
+# uvicorn main:app --reload
